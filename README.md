@@ -22,7 +22,7 @@ El foco del template está puesto en:
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/react-native-template.git
+   git clone https://github.com/tu-usuario/template-rn.git
 2. Ingresar al directorio del proyecto:
     ```bash
     cd template-rn
